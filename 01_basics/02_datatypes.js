@@ -31,12 +31,14 @@ console.log(Boolean(""));         // false (empty string)
 console.log(Boolean("hello"));    // true
 
 
+ 
+
 
 /* link to study
    https://mimo.org/glossary/javascript/type-conversion
 
    for  Type Conversion & Coercion
-   
+
    https://medium.com/@mila.mirovic98/javascript-fundamentals-type-conversion-coercion-8bbba10c9925
 */ 
 

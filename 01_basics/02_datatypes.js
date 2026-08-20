@@ -42,6 +42,15 @@ console.log(Boolean("hello"));    // true
    https://medium.com/@mila.mirovic98/javascript-fundamentals-type-conversion-coercion-8bbba10c9925
 */ 
 
+/* Primitive are call by value...... changes are madeto the copy not the original...
+
+   7 Types: String, Number, Boolean, null, undefined, Symbol, BigInt
+
+   Reference Type (Non Primitive)
+
+   Array, Objects, Functions
+
+*/
 
 
 /*
@@ -57,3 +66,4 @@ null             Null                "object"             Quirk: Known language 
 {} or []      Object / Array         "object"             Arrays are sub-types of objects.
 
 */
+

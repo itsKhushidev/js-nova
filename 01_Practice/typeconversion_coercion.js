@@ -164,7 +164,7 @@ console.log(null >= 0);   //true
 console.log(null > 0);    // false
 
 console.log([] == 0);     //true
-console.log([] === 0);    //false
+// console.log([] === 0);    //false
 
 console.log([1] == 1);             //true      "1" == 1  ---->  1==1
 console.log([1, 2] == "1,2");      //true      "1,2" == "1,2"
